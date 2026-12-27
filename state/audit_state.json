@@ -1,30 +1,153 @@
 {
+  "10-1038-s41597-025-04511-0": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 503,
+    "last_ok": "2026-12-27"
+  },
+  "10-1038-s41597-025-06311-y": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 503,
+    "last_ok": "2026-12-27"
+  },
+  "abcd": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
   "adni": {
     "access_page_sha256": "6a6972b71314435b7d73c3023ad6605fd364ad5a0b7e30a52d4923b5f003d4c6",
-    "checked": "2026-07-21",
+    "checked": "2026-12-27",
     "fail_streak": 0,
     "http_status": 200,
-    "last_ok": "2026-07-21"
+    "last_ok": "2026-12-27"
+  },
+  "bci-competition-iv": {
+    "access_page_sha256": "8f865f57f8638202c65d9d2dfb8fe1e08885e7f0bede048d2aab503fc8627215",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "brats": {
+    "access_page_sha256": "8b300bc9e826cd4f604820dafa96cafbc1847401ebb8a912daa27021eded1841",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27",
+    "redirects_to": "https://www.synapse.org/Synapse:syn53708126"
+  },
+  "chb-mit": {
+    "access_page_sha256": "b513ca5c55b5b17e9c6861c1e3bb1cfbc2ae028bb2fc2fc1ff8b7fcac8cd2126",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
   },
   "eicu-crd": {
-    "access_page_sha256": "b91abd74372edb2f41fe6b60e21b4ebf36374c9bff863bc7be8609732fbd8438",
-    "checked": "2026-07-21",
+    "access_changed_at": "2026-12-27",
+    "access_page_sha256": "f154e52f137fef2bb6b83624e8267b1a74732a41c3525e047f03d7025d13929d",
+    "access_recheck": true,
+    "checked": "2026-12-27",
     "fail_streak": 0,
     "http_status": 200,
-    "last_ok": "2026-07-21"
+    "last_ok": "2026-12-27"
+  },
+  "enigma": {
+    "access_page_sha256": "f6552165c01ab91f1e4000f290fbcfbc185a20cb0f85bee3fb59a8a7e954fa84",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
   },
   "mimic-iv": {
-    "access_page_sha256": "5e568ab4587e44262e030339482d7afe1a495e7263a219969d5bd064fa9df9d3",
-    "checked": "2026-07-21",
+    "access_changed_at": "2026-12-27",
+    "access_page_sha256": "25fc4422fc52c6deb1d7733d5651fc84ac7baf5eee5ce4706f94c84156fbe413",
+    "access_recheck": true,
+    "checked": "2026-12-27",
     "fail_streak": 0,
     "http_status": 200,
-    "last_ok": "2026-07-21"
+    "last_ok": "2026-12-27"
+  },
+  "moabb": {
+    "access_page_sha256": "fafd457d01d0a69e6bb08fc55f658aefecf10b53801425b5a738d52dc1c35221",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "oasis": {
+    "access_page_sha256": "03812d49308bde67db219cc7a31ab62d5101185691214dc881e3d5fbbf77cf30",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "openneuro": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "openneuro-ds008055": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "openneuro-ds008064": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "openneuro-ds008066": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "openneuro-ds008108": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "pgc": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
   },
   "ppmi": {
-    "access_page_sha256": "b42a2660f48b1078f8e536bbb7c43a900a6a571b4297ea60cba735db8e59bf1e",
-    "checked": "2026-07-21",
+    "access_changed_at": "2026-12-27",
+    "access_page_sha256": "12d0d194877e8743f432f12e1344169192c3a21f5d1b251eb378b603c1aa871b",
+    "access_recheck": true,
+    "checked": "2026-12-27",
     "fail_streak": 0,
     "http_status": 200,
-    "last_ok": "2026-07-21"
+    "last_ok": "2026-12-27"
+  },
+  "tcia": {
+    "access_page_sha256": "2de09909eead2b4ba28dcacdc887bce702470ca0f587d2fd1a015f112f585c3c",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "tuh-eeg": {
+    "access_page_sha256": "6ebd6fa1b191f7a5d75037cf57ec7c114a0553be0367f5c563f8ae873a6b4804",
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 200,
+    "last_ok": "2026-12-27"
+  },
+  "uk-biobank": {
+    "checked": "2026-12-27",
+    "fail_streak": 0,
+    "http_status": 403,
+    "last_ok": "2026-12-27"
   }
 }
